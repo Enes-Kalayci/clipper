@@ -24,7 +24,7 @@ adds captions or text on the beat, and lets you check everything before it goes 
 | **Trailer** | Cuts on the scene changes, keeps subtitles that are already in the video, and translates the ones that aren't |
 | **Edit** | Cuts the best shots to the beat of a song, with flashes, zooms, shakes and text that pops in on the hits |
 
-<img src="images/clipper.png" alt="Clipper with three finished clips ready to check">
+<img src="images/clipper.png" alt="Checking clips one at a time: a big preview, the clips in a strip beside it, and Keep and Skip buttons">
 
 ## New: describe an edit
 
@@ -36,19 +36,23 @@ you too.
 Edits made this way use other people's scenes and music, so they are **just for you**. They go into your
 **My edits** folder and Clipper never publishes them.
 
-<img src="images/edit.png" width="720" alt="The Edit panel with a description, two questions from Clipper with answers to tap, and the song set to Find a song on YouTube">
+<img src="images/edit.png" width="720" alt="An edit described in a chat, with two questions from Clipper and answers to tap, and the song set to Find a song on YouTube">
 
 ## What else it does
 
-- **Checks with you first.** Every clip waits for you to watch it, fix it and press Publish.
+- **Checks with you first.** You go through the clips one at a time and press **Keep** or **Skip**, or K and X on the keyboard. Publish sends the ones you kept.
+- **Home shows what needs you**, like a clip to submit to a campaign before its 30 minutes run out, and what Clipper is busy with.
+- **Changes save by themselves.** A new look or text shows in the preview straight away while Clipper remakes the clip.
 - **Publishes to YouTube** with one button, with a daily limit so you never post too much.
 - **Paid campaigns.** Paste a Content Rewards campaign link and Clipper reads the brief, saves the rules, hashtags, ad label and logo, and downloads the campaign's videos into their own folder.
 - **Watches channels for you.** Add YouTube channels you may clip, and Clipper makes clips from their new videos in the background, also when its window is closed.
 - **Gets only the part you need.** Put the times after a link, like `https://youtube.com/watch?v=... 1:02:10-1:04:30`.
-- **Every clip gets its own look.** Fonts and colours that fit what is on screen, or pick your own.
+- **Every clip gets its own look.** Fonts and colours that fit what is on screen, or pick a mood yourself.
 - **AI that watches the video** to choose the best moments, where each one ends, and the titles. You can use Google Gemini's free plan.
 
-<img src="images/look.png" width="300" alt="Choosing a mood, font and colours for one clip, with a preview">
+<img src="images/home.png" alt="Home: what needs you, what Clipper is working on, and a box to paste a link">
+
+<img src="images/look.png" width="300" alt="Choosing a mood for a clip, shown as tiles in their own fonts and colours">
 
 ## Install it
 
@@ -63,8 +67,8 @@ without one. The download is about 220 MB, or 1.5 GB with Nvidia support, plus a
 
 1. Paste a link, or drop a video file into Clipper.
 2. Choose what kind of video it is and click **Make clips**. For an edit, choose **Edit**, describe it or paste the videos, and pick a song.
-3. Watch the result. Fix the words, the length or the look.
-4. Download it, or connect YouTube in **Settings** and publish from Clipper.
+3. Go to **To check**. Watch each clip, fix the words, the length or the look, and press **Keep** or **Skip**.
+4. Press **Publish** for the clips you kept, after connecting YouTube in **Settings**. Or download them.
 
 ## Questions
 
