@@ -4,32 +4,51 @@
 
 # Clipper
 
-**Turn long videos into captioned vertical clips, on your own PC.**
+**Clips and edits for YouTube Shorts, made on your own PC.**
 
-[**Download for Windows**](https://github.com/Enes-Kalayci/clipper/releases/latest/download/ClipperSetup.exe) · [What's new](https://github.com/Enes-Kalayci/clipper/releases)
+Paste a link, or just describe the edit you want. Clipper finds the moments, cuts them to vertical,<br>
+adds captions or text on the beat, and lets you check everything before it goes anywhere.
+
+[**Download for Windows**](https://github.com/Enes-Kalayci/clipper/releases/latest/download/ClipperSetup.exe) · [What's new](https://github.com/Enes-Kalayci/clipper/releases) · [Questions](#questions)
 
 <img src="images/demo.gif" width="620" alt="Three vertical clips with captions that light up word by word, each in its own font and colours">
 
 </div>
 
-## What it does
-
-You give it a video. Clipper finds the best moments, cuts them to vertical, adds captions and shows you the result. You
-check every clip, change what you want, and publish it to YouTube with one button.
+## Four ways to make something
 
 | | |
 |---|---|
-| **Talking** | Finds strong moments in podcasts, interviews and streams from what is being said |
-| **Gameplay** | Finds the loud, hectic moments and can put the facecam on top of the game |
-| **Trailer** | Cuts on the scene changes, where the talking and the music take a break |
-
-- Captions that light up word by word, in ten fonts and any colour
-- Follows the person who is talking, so nobody ends up outside the picture
-- Does several videos in a row while you do something else
-- Saves hashtags, rules and ad labels for paid campaigns
-- Writes titles for you with AI, if you want it to
+| **Talking** | Finds the strong moments in podcasts, interviews and streams from what is being said |
+| **Gameplay** | Finds the loud, hectic moments and puts the facecam on top of the game |
+| **Trailer** | Cuts on the scene changes, keeps subtitles that are already in the video, and translates the ones that aren't |
+| **Edit** | Cuts the best shots to the beat of a song, with flashes, zooms, shakes and text that pops in on the hits |
 
 <img src="images/clipper.png" alt="Clipper with three finished clips ready to check">
+
+## New: describe an edit
+
+Type what you want, like *"a cool emotional Spider-Man edit about Gwen"*. Clipper asks a few quick questions about
+whatever is unclear, like which movies or what feeling it should end on. Then it searches YouTube, watches the videos,
+picks the right moments and downloads only those seconds, never whole movies or episodes. It can find the song for
+you too.
+
+Edits made this way use other people's scenes and music, so they are **just for you**. They go into your
+**My edits** folder and Clipper never publishes them.
+
+<img src="images/edit.png" width="720" alt="The Edit panel with a description, two questions from Clipper with answers to tap, and the song set to Find a song on YouTube">
+
+## What else it does
+
+- **Checks with you first.** Every clip waits for you to watch it, fix it and press Publish.
+- **Publishes to YouTube** with one button, with a daily limit so you never post too much.
+- **Paid campaigns.** Paste a Content Rewards campaign link and Clipper reads the brief, saves the rules, hashtags, ad label and logo, and downloads the campaign's videos into their own folder.
+- **Watches channels for you.** Add YouTube channels you may clip, and Clipper makes clips from their new videos in the background, also when its window is closed.
+- **Gets only the part you need.** Put the times after a link, like `https://youtube.com/watch?v=... 1:02:10-1:04:30`.
+- **Every clip gets its own look.** Fonts and colours that fit what is on screen, or pick your own.
+- **AI that watches the video** to choose the best moments, where each one ends, and the titles. You can use Google Gemini's free plan.
+
+<img src="images/look.png" width="300" alt="Choosing a mood, font and colours for one clip, with a preview">
 
 ## Install it
 
@@ -43,11 +62,9 @@ without one. The download is about 220 MB, or 1.5 GB with Nvidia support, plus a
 ## Make your first clip
 
 1. Paste a link, or drop a video file into Clipper.
-2. Choose what kind of video it is and click **Make clips**.
-3. Watch the clips. Fix the words, the length or the look.
-4. Download them, or connect YouTube in **Settings** and publish from Clipper.
-
-<img src="images/look.png" width="300" alt="Choosing a mood, font and colours for one clip, with a preview">
+2. Choose what kind of video it is and click **Make clips**. For an edit, choose **Edit**, describe it or paste the videos, and pick a song.
+3. Watch the result. Fix the words, the length or the look.
+4. Download it, or connect YouTube in **Settings** and publish from Clipper.
 
 ## Questions
 
@@ -58,16 +75,18 @@ Clipper isn't signed with a paid certificate, so Windows doesn't know who made i
 
 #### Are my videos sent anywhere?
 
-Making clips happens on your own PC. Something is only sent when you use a feature that needs it:
+Making clips and edits happens on your own PC. Something is only sent when you use a feature that needs it:
 
 - **Publishing** sends the clip to [Upload-Post](https://www.upload-post.com), which puts it on your YouTube channel.
-- **AI titles with Google Gemini** send four pictures from each clip and what is said in it to Google.
+- **The AI**, if you turn it on, gets a small, low quality copy of the video, a few pictures and what is said, so it can pick moments and write titles. With Google Gemini that goes to Google.
+- **Describing an edit** sends your description and answers to the AI, and searches YouTube.
 
-Clipper also goes online to download videos, tools and updates.
+Clipper also goes online to download videos, songs, tools and updates.
 
 #### Does it cost anything?
 
-Clipper is free. Publishing uses your own Upload-Post account, which has a free plan with a monthly limit.
+Clipper is free. Publishing uses your own Upload-Post account, and the AI uses your own key. Both have free plans
+with limits. On Gemini's free plan, one described edit uses about 8 of your daily requests.
 
 #### How do I update it?
 
@@ -79,7 +98,8 @@ Uninstall it in Windows like any other program. It asks before it deletes any cl
 
 #### Which videos can I use?
 
-Only clip videos you made yourself or have permission to use.
+Only publish clips of videos you made yourself, campaign footage, or videos you have permission to use. Edits from
+movie scenes or songs found on YouTube stay in **My edits**, for you only.
 
 ## Something wrong?
 
